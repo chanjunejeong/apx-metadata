@@ -1,0 +1,24 @@
+{
+  "name": "APX Token",
+  "symbol": "APX",
+  "description": "The official APX Token of AE Corporation — hybrid utility & corporate token.",
+  "image": "https://raw.githubusercontent.com/hellochanchan/apx-metadata/main/apx.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Fungible Token"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana Devnet"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/hellochanchan/apx-metadata/main/apx.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
